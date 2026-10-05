@@ -13,19 +13,23 @@
 
     html,
     body {
-      height: 100%;
-      overflow: hidden;
+      /* height: 100%;
+      overflow: hidden; */
+      min-height: 100%;
     }
 
     body {
-      display: grid;
-      grid-template-rows: auto minmax(0, 1fr);
+      /* display: grid;
+      grid-template-rows: auto minmax(0, 1fr); */
+      display: flex;
+      flex-direction: column;
       font-family: Georgia, "Times New Roman", serif;
       background: #F7EBEB;
       color: #2b1404;
       line-height: 1.5;
     }
 
+    /*
     .bg-berries {
       position: fixed;
       inset: 0;
@@ -40,6 +44,7 @@
       position: relative;
       z-index: 1;
     }
+    */
 
     .top {
       display: flex;
@@ -47,7 +52,7 @@
       align-items: flex-start;
       gap: 48px;
       padding: 40px 48px 28px;
-      background: transparent;
+      /* background: transparent; */
     }
 
     header {
@@ -99,6 +104,7 @@
       color: #2b1404;
     }
 
+    /*
     .menu {
       --tab: 80px;
       --gap: 24px;
@@ -190,6 +196,39 @@
       visibility: visible;
       pointer-events: auto;
     }
+    */
+
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding: 0 48px 48px;
+    }
+
+    .item {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #42552A;
+    }
+
+    .item h2 {
+      display: flex;
+      align-items: center;
+      min-height: 80px;
+      margin: 0;
+      padding: 0 28px;
+      background: #2E3B1D;
+      color: #fff;
+    }
+
+    .item-body {
+      padding: 28px 40px;
+      color: #fff;
+      text-align: left;
+      font-size: 1.5rem;
+    }
 
     .item ul {
       list-style: none;
@@ -205,6 +244,7 @@
   </style>
 </head>
 <body>
+  <!--
   <svg class="bg-berries" aria-hidden="true">
     <defs>
       <symbol id="strawberry" viewBox="0 0 48 68">
@@ -259,6 +299,7 @@
     </defs>
     <rect width="100%" height="100%" fill="url(#berry-pattern)"/>
   </svg>
+  -->
 
   <div class="top">
     <header>
@@ -299,6 +340,7 @@
       </div>
     </article>
 
+    <!--
     <article class="item">
       <h2>Writing</h2>
       <div class="item-body">
@@ -307,9 +349,11 @@
         </p>
       </div>
     </article>
+    -->
   </nav>
 
   <script>
+    /*
     const items = document.querySelectorAll(".item");
 
     items.forEach((item) => {
@@ -318,6 +362,7 @@
         item.classList.add("is-active");
       });
     });
+    */
   </script>
 </body>
 </html>
