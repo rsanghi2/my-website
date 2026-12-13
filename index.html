@@ -5,42 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ruchika Sanghi</title>
   <style>
+    :root {
+      --dark: #331C08;
+      --mid: #664C36;
+      --light: #FFD3AC;
+      --grey: #CCBEB1;
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    html,
     body {
-      /* height: 100%;
-      overflow: hidden; */
-      min-height: 100%;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+      background: var(--light);
+      color: var(--dark);
     }
 
-    body {
-      /* display: grid;
-      grid-template-rows: auto minmax(0, 1fr); */
-      display: flex;
-      flex-direction: column;
-      font-family: Georgia, "Times New Roman", serif;
-      background: #FFD3AC;
-      color: #331C08;
-      line-height: 1.5;
+    a {
+      color: inherit;
     }
 
     .top {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 48px;
       padding: 40px 48px 28px;
-      /* background: transparent; */
-    }
-
-    header {
-      display: flex;
-      flex-direction: column;
     }
 
     h1 {
@@ -50,30 +45,29 @@
     }
 
     .tagline {
-      margin-top: 0;
       margin-left: 1px;
       font-size: 1.4rem;
     }
 
-    .contact {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      text-align: right;
-      width: fit-content;
-    }
-
-    .item h2,
-    .contact h2 {
+    h2 {
       font-size: 1.35rem;
-      font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
     }
 
+    .contact {
+      text-align: right;
+    }
+
     .contact h2 {
-      margin: 0;
       line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      border-top: 1px solid #CCBEB1;
+      padding-top: 10px;
+      font-size: 1.2rem;
     }
 
     .menu {
@@ -84,82 +78,71 @@
     }
 
     .item {
-      display: flex;
-      flex-direction: column;
       overflow: hidden;
       border-radius: 10px;
-      background: #664C36;
+      background: var(--mid);
+      color: --grey;
     }
 
     .item h2 {
       display: flex;
       align-items: center;
       min-height: 80px;
-      margin: 0;
       padding: 0 28px;
-      background: #331C08;
-      color: #FFD3AC;
+      background: var(--dark);
     }
 
     .item-body {
       padding: 28px 40px;
-      color: #CCBEB1;
-      text-align: left;
       font-size: 1.5rem;
     }
 
+    .item ul {
+      list-style: none;
+    }
+
+    .item li + li {
+      margin-top: 10px;
+    }
   </style>
 </head>
 <body>
-  <div class="top">
-    <header>
+  <header class="top">
+    <div>
       <h1>Ruchika Sanghi</h1>
       <p class="tagline">Student, Programmer, Writer.</p>
-    </header>
+    </div>
 
     <aside class="contact">
-      <h2>contact</h2>
+      <h2>Contact</h2>
       <p>
-        <a>sanghiruchika@gmail.com</a>
+        <a href="mailto:sanghiruchika@gmail.com">sanghiruchika@gmail.com</a>
         ·
         <a href="https://github.com/rsanghi2">GitHub</a>
         ·
         <a href="https://www.linkedin.com/in/ruchika-sanghi-2b1565374">LinkedIn</a>
       </p>
     </aside>
-  </div>
+  </header>
 
-  <nav class="menu">
-    <article class="item is-active">
+  <main class="menu">
+    <section class="item">
       <h2>About Me</h2>
       <div class="item-body">
-        <p>
-          Hey! I'm Ruchika, a computer science student at UT Austin with a passion for computer graphics and writing. You can take a look at some of the computer graphic projects I've worked on below. My writing is soon to be added to the page!
-        </p>
+        <p>Hey! I'm Ruchika, a computer science student at UT Austin with a passion for computer graphics and writing. You can take a look at some of the computer graphics projects I've worked on below. My writing is soon to be added to the page!</p>
       </div>
-    </article>
+    </section>
 
-    <article class="item">
+    <section class="item">
       <h2>Computer Graphics</h2>
       <div class="item-body">
         <ul>
           <li><a href="https://github.com/harinik961/ShadyShaders-ImgToWatercolor.git">Watercolor Shader</a> — As the user presses the mouse, a water drop spreads across the image, blurring it to give it a watercolor effect.</li>
-          <li><a href="https://github.com/rsanghi2/acceleration_structures.git">Ray Tracer</a> — A Ray Tracer with reflection and refraction calculations, the Phong illumination model, texture mapping, and antialiasing.</li>
-          <li><a href="https://github.com/harinik961/Project-5-Keyframing-and-Animation-FINAL.git">Animation, Keyframing, and Interactivity</a> - A real-time WebGL skinning engine with interactive ray-casting bone selection, GPU-based linear blend skinning, and keyframe playback with quaternion SLERP interpolation.</li>
+          <li><a href="https://github.com/rsanghi2/acceleration_structures.git">Ray Tracer</a> — A ray tracer with reflection and refraction calculations, the Phong illumination model, texture mapping, and antialiasing.</li>
+          <li><a href="https://github.com/harinik961/Project-5-Keyframing-and-Animation-FINAL.git">Animation, Keyframing, and Interactivity</a> — A real-time WebGL skinning engine with interactive ray-casting bone selection, GPU-based linear blend skinning, and keyframe playback with quaternion SLERP interpolation.</li>
         </ul>
       </div>
-    </article>
-
-    <!--
-    <article class="item">
-      <h2>Writing</h2>
-      <div class="item-body">
-        <p>
-          writing tab test
-        </p>
-      </div>
-    </article>
-    -->
-  </nav>
+    </section>
+  </main>
 </body>
 </html>
